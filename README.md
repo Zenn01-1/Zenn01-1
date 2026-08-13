@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello there 👋, my names Lucas Sena
 
 <!--
 **Zenn01-1/Zenn01-1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
